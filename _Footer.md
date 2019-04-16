@@ -10,10 +10,3 @@ Install matplotlib
 `pip install matplotlib`
 
 
-and use this code
-> import cv2
-> import numpy
-> import matplotlib
-
-
-> print(cv2.__version__)
