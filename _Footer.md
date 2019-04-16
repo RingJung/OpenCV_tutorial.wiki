@@ -11,9 +11,8 @@ Install matplotlib
 
 
 and use this code
-`import cv2`
-`import numpy`
-`import matplotlib`
+`import cv2
+import numpy
+import matplotlib
 
-
-`print(cv2.__version__)`
+print(cv2.__version__)`
